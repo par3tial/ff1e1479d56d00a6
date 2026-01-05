@@ -1,0 +1,408 @@
+[Script Info]
+Title: English (US)
+Original Script: Showgate  [http://www.crunchyroll.com/user/Showgate]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: No margin,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0000,0000,0018,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:32.86,0:01:38.03,Main,Sign,0000,0000,0000,,{\fad(440,480)\bord3\fnCourier New\an9\b1\shad0\fs16\pos(610.286,71.507)}#The{\c&HE37EE3&}Homeless{\c&HFFFFFF&}Gourmet
+Dialogue: 0,0:01:34.13,0:01:35.61,Main - Italics,Livia,0000,0000,0000,,Suzuki-dono...
+Dialogue: 0,0:01:36.44,0:01:39.19,Main - Italics,Livia,0000,0000,0000,,I guess you've returned \Nto where you belong.
+Dialogue: 0,0:01:41.08,0:01:42.80,Main - Italics,Livia,0000,0000,0000,,Please take care.
+Dialogue: 0,0:01:42.80,0:01:45.28,Main - Italics,Livia,0000,0000,0000,,I will try to survive on my own.
+Dialogue: 0,0:01:48.32,0:01:52.16,Main - Italics,Livia,0000,0000,0000,,Now then, I'll need to procure some food.
+Dialogue: 0,0:01:53.15,0:01:56.19,Main - Italics,Livia,0000,0000,0000,,If I remember correctly, \Nthe fish in this river...
+Dialogue: 0,0:01:56.39,0:02:01.63,Flashback,Suzuki,0000,0000,0000,,In order to fish in the Nagara River, \Nyou need to buy a fishing permit.
+Dialogue: 0,0:02:03.43,0:02:07.28,Main - Italics,Livia,0000,0000,0000,,To think there's perfectly delicious food\N swimming right in front of me
+Dialogue: 0,0:02:07.28,0:02:09.82,Main - Italics,Livia,0000,0000,0000,,and all I can do is look at it...
+Dialogue: 0,0:02:12.55,0:02:14.71,Main,Livia,0000,0000,0000,,I'm quite hungry.
+Dialogue: 0,0:02:15.91,0:02:16.86,Main,Livia,0000,0000,0000,,A grasshopper?
+Dialogue: 0,0:02:18.91,0:02:21.04,Main,Livia,0000,0000,0000,,No, no, hold it right there!
+Dialogue: 0,0:02:21.04,0:02:22.70,Main,Livia,0000,0000,0000,,That's a bug.
+Dialogue: 0,0:02:23.09,0:02:26.67,Main,Livia,0000,0000,0000,,How could I, a proud noble\Nof the empire, consume a {\i1}bug{\i0}?!
+Dialogue: 0,0:02:27.00,0:02:31.81,Main,Livia,0000,0000,0000,,When I didn't resort to such a thing\Neven when our country was destroyed?!
+Dialogue: 0,0:02:41.38,0:02:42.77,Main - Italics,Livia,0000,0000,0000,,Grasshoppers are good!
+Dialogue: 0,0:02:43.46,0:02:46.18,Main - Italics,Livia,0000,0000,0000,,How can they be so delicious?
+Dialogue: 0,0:02:47.31,0:02:49.10,Main,Livia,0000,0000,0000,,Grasshoppers are scrumptious!
+Dialogue: 0,0:02:49.58,0:02:51.45,Main,Livia,0000,0000,0000,,I hate that they're so delectable!
+Dialogue: 0,0:02:55.41,0:02:57.44,Main,Livia,0000,0000,0000,,Good morning, Murata-dono.
+Dialogue: 0,0:02:57.44,0:02:58.96,Main - Top,Murata,0000,0000,0000,,Oh, heya.
+Dialogue: 0,0:02:58.51,0:03:00.93,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(310,1)\c&HFFFFFF&\pos(321.93,278.097)}Murata
+Dialogue: 0,0:02:58.96,0:03:00.90,Main - Top,Murata,0000,0000,0000,,Where's Suzuki-san today?
+Dialogue: 0,0:03:01.49,0:03:04.50,Main,Livia,0000,0000,0000,,Suzuki-dono has returned \Nto where he belongs.
+Dialogue: 0,0:03:04.50,0:03:09.96,Main,Murata,0000,0000,0000,,Hey, that's great. But are you \Ngoing to be all right by your lonesome?
+Dialogue: 0,0:03:09.96,0:03:12.63,Main,Livia,0000,0000,0000,,Yes, I'm somehow managing on my own.
+Dialogue: 0,0:03:12.63,0:03:16.73,Main,Murata,0000,0000,0000,,I see. We all gather around \Nhere in the evenings,
+Dialogue: 0,0:03:16.73,0:03:19.19,Main,Murata,0000,0000,0000,,so swing by if you feel like it.
+Dialogue: 0,0:03:19.19,0:03:21.64,Main,Murata,0000,0000,0000,,You can at least kill some time.
+Dialogue: 0,0:03:21.64,0:03:24.66,Main,Livia,0000,0000,0000,,Sure. Thanks for looking out for me.
+Dialogue: 0,0:03:28.10,0:03:29.57,Main,Man,0000,0000,0000,,Seriously?
+Dialogue: 0,0:03:29.57,0:03:32.01,Main,Man,0000,0000,0000,,What? I've never heard of them.
+Dialogue: 0,0:03:32.01,0:03:34.25,Main,Man,0000,0000,0000,,Come on, now.
+Dialogue: 0,0:03:34.25,0:03:38.44,Main,Livia,0000,0000,0000,,I decided to take you up on your invitation.
+Dialogue: 0,0:03:39.18,0:03:42.67,Main,Livia,0000,0000,0000,,If you'd like... please, \Nhelp yourselves to this.
+Dialogue: 0,0:03:42.67,0:03:45.27,Main,Murata,0000,0000,0000,,Wow, grasshopper tempura?
+Dialogue: 0,0:03:45.27,0:03:46.45,Main,Murata,0000,0000,0000,,Did you make that?
+Dialogue: 0,0:03:46.45,0:03:47.43,Main,Livia,0000,0000,0000,,Yes.
+Dialogue: 0,0:03:47.43,0:03:51.23,Main,Kurinohara,0000,0000,0000,,Man, these go great with some sake!
+Dialogue: 0,0:03:51.23,0:03:53.63,Main,Kurinohara,0000,0000,0000,,Let's break out the special stuff!
+Dialogue: 0,0:03:52.69,0:03:53.63,Main,Sign,0000,0000,0000,,{\fad(250,1)\pos(332,219.714)\fnTimes New Roman\fs16\b1\shad0\c&H77799A&\3c&H191C2E&}Kukkoro
+Dialogue: 0,0:03:53.63,0:03:56.71,Main,Murata,0000,0000,0000,,You sure are generous, Kurinohara-san!
+Dialogue: 0,0:03:57.82,0:04:00.59,Main,Kurinohara,0000,0000,0000,,I won big in pachinko.
+Dialogue: 0,0:04:00.59,0:04:03.43,Main,Livia,0000,0000,0000,,What is this "pachinko"?
+Dialogue: 0,0:04:03.43,0:04:06.05,Main,Kurinohara,0000,0000,0000,,Oh? You interested, lass?
+Dialogue: 0,0:04:06.05,0:04:08.13,Main,Kurinohara,0000,0000,0000,,You see, pachinko is...
+Dialogue: 0,0:04:08.37,0:04:10.57,Main,Kurinohara,0000,0000,0000,,You feel like a king when you win!
+Dialogue: 0,0:04:14.47,0:04:16.57,Main,Livia,0000,0000,0000,,How delicious!
+Dialogue: 0,0:04:16.57,0:04:18.21,Main,Murata,0000,0000,0000,,Look at you.
+Dialogue: 0,0:04:18.21,0:04:20.02,Main,Kurinohara,0000,0000,0000,,Way to go, lass!
+Dialogue: 0,0:04:21.92,0:04:25.25,Main - Italics,Sosuke,0000,0000,0000,,I was worried, but it looks \Nlike she's having fun.
+Dialogue: 0,0:04:33.32,0:04:36.36,Main - Italics,Livia,0000,0000,0000,,The rice in this world is truly delicious.
+Dialogue: 0,0:04:36.36,0:04:37.81,Main,Saito,0000,0000,0000,,Hello.
+Dialogue: 0,0:04:39.20,0:04:40.33,Main,Livia,0000,0000,0000,,Hello there.
+Dialogue: 0,0:04:40.33,0:04:43.01,Main,Saito,0000,0000,0000,,Oh, so you can speak Japanese!
+Dialogue: 0,0:04:43.01,0:04:45.15,Main,Saito,0000,0000,0000,,Do you like the food?
+Dialogue: 0,0:04:45.15,0:04:47.55,Main,Livia,0000,0000,0000,,Yes. It's rather tasty.
+Dialogue: 0,0:04:47.55,0:04:49.24,Main,Saito,0000,0000,0000,,That's great!
+Dialogue: 0,0:04:47.85,0:04:51.31,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(310,320)\c&HFFFFFF&\pos(460.787,251.811)}Saito
+Dialogue: 0,0:04:47.85,0:04:51.31,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(310,320)\c&HFFFFFF&\an8\pos(185.93,123.811)}Aoki
+Dialogue: 0,0:04:49.24,0:04:53.52,Main,Saito,0000,0000,0000,,Say, would you care to chat with us for a bit?
+Dialogue: 0,0:04:53.52,0:04:55.31,Main,Livia,0000,0000,0000,,I certainly wouldn't mind.
+Dialogue: 0,0:04:56.23,0:04:59.40,Main,Saito,0000,0000,0000,,Miss, you seem rather young.
+Dialogue: 0,0:04:59.40,0:05:02.43,Main,Saito,0000,0000,0000,,You must have been through quite an ordeal.
+Dialogue: 0,0:05:02.75,0:05:06.06,Main,Livia,0000,0000,0000,,Huh? Er, yes, you could say that.
+Dialogue: 0,0:05:06.06,0:05:09.37,Main,Saito,0000,0000,0000,,Are you struggling with anything \Nin your everyday life?
+Dialogue: 0,0:05:09.78,0:05:12.41,Main,Livia,0000,0000,0000,,Oh, no, not really.
+Dialogue: 0,0:05:12.67,0:05:16.62,Main,Saito,0000,0000,0000,,Listen, just so you know,\N you don't need to hold back with us.
+Dialogue: 0,0:05:16.62,0:05:19.12,Main,Aoki,0000,0000,0000,,That's right. You can tell us everything.
+Dialogue: 0,0:05:19.50,0:05:24.59,Main,Livia,0000,0000,0000,,Hmm... Well, if anything, I guess there's \Nthe fact that I can't find a job.
+Dialogue: 0,0:05:24.59,0:05:28.24,Main,Livia,0000,0000,0000,,I haven't been able to sign a lease \N or open a bank account.
+Dialogue: 0,0:05:28.24,0:05:31.72,Main,Livia,0000,0000,0000,,And I don't have a family register,\Nso I can't really solve all of that.
+Dialogue: 0,0:05:31.72,0:05:34.07,Main,Saito and Aoki,0000,0000,0000,,You're definitely struggling!
+Dialogue: 0,0:05:34.07,0:05:38.05,Main,Livia,0000,0000,0000,,Well, I was planning on figuring\N it all out eventually,
+Dialogue: 0,0:05:38.05,0:05:42.04,Main,Livia,0000,0000,0000,,but taking it easy here for a bit\Nisn't so bad.
+Dialogue: 0,0:05:42.04,0:05:43.76,Main,Saito,0000,0000,0000,,T-Taking it easy?
+Dialogue: 0,0:05:43.76,0:05:45.95,Main,Aoki,0000,0000,0000,,You're so positive.
+Dialogue: 0,0:05:46.54,0:05:47.37,Main,Saito,0000,0000,0000,,I know.
+Dialogue: 0,0:05:47.68,0:05:51.27,Main,Saito,0000,0000,0000,,Why don't you come see what our clan is like?
+Dialogue: 0,0:05:51.27,0:05:53.44,Main,Livia,0000,0000,0000,,What is this "clan" you speak of?
+Dialogue: 0,0:05:53.44,0:05:57.70,Main,Saito,0000,0000,0000,,I'm talking about our group, \Nthe World's Branch Hill Clan.
+Dialogue: 0,0:05:58.45,0:06:03.80,Main,Saito,0000,0000,0000,,In order to create a world where everyone \Ncan be happy, we feed the needy,
+Dialogue: 0,0:06:03.80,0:06:08.14,Main,Saito,0000,0000,0000,,do volunteer work, and sell \Ngoods that enrich people's lives.
+Dialogue: 0,0:06:08.14,0:06:10.96,Main,Livia,0000,0000,0000,,Ah, what a wonderful organization.
+Dialogue: 0,0:06:10.96,0:06:12.76,Main,Aoki,0000,0000,0000,,It is!
+Dialogue: 0,0:06:12.76,0:06:16.93,Main,Saito,0000,0000,0000,,My life has changed so much \Nsince I discovered the clan.
+Dialogue: 0,0:06:17.35,0:06:21.39,Main,Saito,0000,0000,0000,,If you become a clan member,\Nyou can live in our clan home too.
+Dialogue: 0,0:06:21.64,0:06:25.98,Main,Livia,0000,0000,0000,,Oh! Then would it be all right \Nif I came and had a look?
+Dialogue: 0,0:06:25.98,0:06:27.06,Main,Saito and Aoki,0000,0000,0000,,Of course!
+Dialogue: 0,0:06:28.97,0:06:31.91,Main,Sign,0000,0000,0000,,{\fnArial\b1\fay.05\fs14\c&HFAF7E8&\3c&HB6924F&\4c&HB6924F&\pos(299.333,128.667)}Kaburaya Detective Agency
+Dialogue: 0,0:06:28.97,0:06:31.91,Main,Sign,0000,0000,0000,,{\fnArial\b1\shad0\fay.04\fs8\c&H5D262D&\an8\3c&H356EA3&\blur2\4c&HBE9546&\pos(323.333,243.999)}RAICHO
+Dialogue: 0,0:06:29.49,0:06:34.70,Main,Sign,0000,0000,0000,,{\fad(440,480)\bord3\fnCourier New\an1\b1\shad0\fs16\pos(32.572,289.221)}#The{\c&HE37EE3&}Savior{\c&HFFFFFF&}LadyKnight
+Dialogue: 1,0:06:29.83,0:06:35.11,Main - Top,Young saleswoman,0000,0000,0000,,And just for you today, we're willing to sell\Nthis statue at a special low price.
+Dialogue: 0,0:06:35.42,0:06:38.43,Main,Sosuke,0000,0000,0000,,Yeah, I'm good. Please leave.
+Dialogue: 0,0:06:38.43,0:06:39.97,Main,Young saleswoman,0000,0000,0000,,Oh, don't say that!
+Dialogue: 0,0:06:39.97,0:06:44.29,Main,Young saleswoman,0000,0000,0000,,With this, your luck will skyrocket \Nand you can kiss your meager life goodbye!
+Dialogue: 0,0:06:44.29,0:06:45.19,Main,Sosuke,0000,0000,0000,,Mind your damn business!
+Dialogue: 0,0:06:45.19,0:06:48.46,Main,Young saleswoman,0000,0000,0000,,Ah, at least let us pray for you!
+Dialogue: 0,0:06:48.46,0:06:49.29,Main,Suzuki,0000,0000,0000,,Shut up!
+Dialogue: 0,0:06:54.16,0:06:56.05,Main,Sara,0000,0000,0000,,What were they trying to sell?
+Dialogue: 0,0:06:56.55,0:06:59.38,Main,Sosuke,0000,0000,0000,,Some statue that purges evil spirits
+Dialogue: 0,0:06:59.38,0:07:02.14,Main,Sosuke,0000,0000,0000,,and brings the house good luck, apparently.
+Dialogue: 0,0:07:02.14,0:07:05.06,Main,Sara,0000,0000,0000,,That is precisely what we need most!
+Dialogue: 0,0:07:05.06,0:07:07.86,Main,Sara,0000,0000,0000,,Chase them down at once and purchase it!
+Dialogue: 0,0:07:07.86,0:07:12.17,Main,Sosuke,0000,0000,0000,,Chill. Like anything like that\N is real in this world.
+Dialogue: 0,0:07:12.17,0:07:13.45,Main,Sara,0000,0000,0000,,What?
+Dialogue: 0,0:07:13.45,0:07:15.52,Main,Sosuke,0000,0000,0000,,It's supernatural-related fraud.
+Dialogue: 0,0:07:15.52,0:07:18.36,Main,Sosuke,0000,0000,0000,,They hawk bogus wares.
+Dialogue: 0,0:07:18.60,0:07:22.21,Main,Sara,0000,0000,0000,,My word! And this is acceptable here?
+Dialogue: 0,0:07:22.21,0:07:28.38,Main,Sosuke,0000,0000,0000,,If the person selling the stuff is aware\Nthat it has absolutely no power or benefit,
+Dialogue: 0,0:07:28.38,0:07:31.04,Main,Sosuke,0000,0000,0000,,it could be considered fraud or extortion.
+Dialogue: 0,0:07:31.04,0:07:34.54,Main,Sosuke,0000,0000,0000,,But those people genuinely seemed\Nto believe what they were saying.
+Dialogue: 0,0:07:34.99,0:07:39.96,Main,Sosuke,0000,0000,0000,,They're still young, so maybe they got\Ndragged into some fake club in college.
+Dialogue: 0,0:07:39.96,0:07:41.94,Main,Sara,0000,0000,0000,,A fake club?
+Dialogue: 0,0:07:42.47,0:07:47.19,Main,Sosuke,0000,0000,0000,,Religious or political organizations \Nsometimes pretend to be normal groups
+Dialogue: 0,0:07:47.19,0:07:49.02,Main,Sosuke,0000,0000,0000,,to lure in students.
+Dialogue: 0,0:07:49.94,0:07:54.75,Main,Sosuke,0000,0000,0000,,If you follow blindly, you end up under\N their mind control and become one of them.
+Dialogue: 0,0:07:54.75,0:07:56.58,Main,Sara,0000,0000,0000,,And how do they accomplish that?
+Dialogue: 0,0:07:56.85,0:08:00.03,Main,Sosuke,0000,0000,0000,,The most famous method is subliminal stimuli.
+Dialogue: 0,0:08:00.03,0:08:02.24,Main,Sosuke,0000,0000,0000,,It affects people's subconscious
+Dialogue: 0,0:08:02.24,0:08:05.99,Main,Sosuke,0000,0000,0000,,with visuals and sounds you don't perceive.
+Dialogue: 0,0:08:05.99,0:08:08.95,Main,Sosuke,0000,0000,0000,,Though it's unclear\Nif it's just a bunch of hogwash.
+Dialogue: 0,0:08:10.00,0:08:13.98,Main,Sosuke,0000,0000,0000,,Honestly, the most common way is to \Napproach and convince people directly.
+Dialogue: 0,0:08:13.98,0:08:16.30,Main,Sara,0000,0000,0000,,That sounds surprisingly... proper.
+Dialogue: 0,0:08:17.02,0:08:19.47,Main,Sosuke,0000,0000,0000,,No matter how absurd something might be,
+Dialogue: 0,0:08:19.47,0:08:23.63,Main,Sosuke,0000,0000,0000,,if a true believer espouses it\Nwith all their heart...
+Dialogue: 0,0:08:23.63,0:08:26.08,Main,Sosuke,0000,0000,0000,,you're surprisingly likely to buy in.
+Dialogue: 0,0:08:27.09,0:08:32.42,Main,Sosuke,0000,0000,0000,,But it's not like you're going to learn the\Nsecret of some unknown world from a stranger.
+Dialogue: 0,0:08:38.40,0:08:40.90,Main,Saito,0000,0000,0000,,This is our home.
+Dialogue: 0,0:08:41.32,0:08:43.14,Main,Saito,0000,0000,0000,,We even have a gymnasium.
+Dialogue: 0,0:08:43.14,0:08:45.96,Main,Saito,0000,0000,0000,,Would you like to play a \Nlittle game of basketball?
+Dialogue: 0,0:08:45.96,0:08:47.38,Main,Livia,0000,0000,0000,,Basketball?
+Dialogue: 0,0:08:47.92,0:08:51.02,Main,Saito,0000,0000,0000,,We'd like to rent the basketball \Ncourt for an hour.
+Dialogue: 0,0:08:51.53,0:08:54.25,Main,Livia,0000,0000,0000,,Saito-dono, what are these?
+Dialogue: 0,0:08:54.50,0:08:56.85,Main,Saito,0000,0000,0000,,They're hill bills,\Nthe currency the clan uses.
+Dialogue: 0,0:08:56.85,0:08:59.48,Main,Saito,0000,0000,0000,,You earn them by contributing to the clan.
+Dialogue: 0,0:08:59.47,0:09:05.44,Main,Sign,0000,0000,0000,,{\pos(433.714,188.286)\fnArial\fs8\shad0\c&H000000&\3c&HF3F1F3&}Bathrooms
+Dialogue: 0,0:08:59.48,0:09:02.60,Main,Livia,0000,0000,0000,,You can't use standard Japanese currency?
+Dialogue: 0,0:09:02.60,0:09:05.45,Main,Saito,0000,0000,0000,,Here at home, you can only use hill bills.
+Dialogue: 0,0:09:05.44,0:09:06.90,Main,Sign,0000,0000,0000,,{\fnArial\fs18\shad0\bord0\frz153.2\i1\pos(129.142,355.714)\c&H4E5652&}Gymnasium Sign-Up Form
+Dialogue: 0,0:09:05.44,0:09:06.90,Main,Sign,0000,0000,0000,,{\fnArial\fs18\shad0\frz153.2\i1\c&H4E5652&\pos(106.285,275.143)\3c&HE2ECE8&}Name
+Dialogue: 0,0:09:05.74,0:09:08.59,Main - Top,Saito,0000,0000,0000,,You can convert Japanese yen \Nto hill bills, though.
+Dialogue: 0,0:09:09.03,0:09:11.23,Main,Livia,0000,0000,0000,,What about hill bills into yen?
+Dialogue: 0,0:09:11.23,0:09:13.15,Main,Saito,0000,0000,0000,,Oh, there's no need.
+Dialogue: 0,0:09:13.15,0:09:16.85,Main,Saito,0000,0000,0000,,The system is designed to make you want to work for the good of society
+Dialogue: 0,0:09:16.85,0:09:18.76,Main,Saito,0000,0000,0000,,instead of for money!
+Dialogue: 0,0:09:19.34,0:09:21.17,Main,Livia,0000,0000,0000,,I see...
+Dialogue: 0,0:09:24.94,0:09:25.80,Main,Livia,0000,0000,0000,,Hmm...
+Dialogue: 0,0:09:26.58,0:09:28.41,Main,Saito,0000,0000,0000,,Livia-san! Over here!
+Dialogue: 0,0:09:29.27,0:09:30.37,Main,Livia,0000,0000,0000,,Like this?
+Dialogue: 0,0:09:30.87,0:09:31.82,Main,Saito,0000,0000,0000,,Perfect!
+Dialogue: 0,0:09:36.33,0:09:39.24,Main,Livia,0000,0000,0000,,Ooh, that was brilliant, Saito-dono!
+Dialogue: 0,0:09:40.03,0:09:43.67,Main,Saito,0000,0000,0000,,To be honest, I trained to go pro.
+Dialogue: 0,0:09:43.67,0:09:45.14,Main,Livia,0000,0000,0000,,Oh, I see!
+Dialogue: 0,0:09:45.14,0:09:48.42,Main,Saito,0000,0000,0000,,But that dream was shattered\N when I got injured.
+Dialogue: 0,0:09:48.42,0:09:50.60,Main,Livia,0000,0000,0000,,I'm very sorry to hear that.
+Dialogue: 0,0:09:50.60,0:09:55.68,Main,Saito,0000,0000,0000,,Oh, it's fine. Right now, I'm living a \Nfulfilling life thanks to the clan.
+Dialogue: 0,0:09:57.58,0:09:58.78,Main,Livia,0000,0000,0000,,Whoops!
+Dialogue: 0,0:10:02.70,0:10:03.82,Main,Livia,0000,0000,0000,,There!
+Dialogue: 0,0:10:05.28,0:10:06.54,Main,Clan member B,0000,0000,0000,,Seriously?
+Dialogue: 0,0:10:06.54,0:10:08.42,Main,Clan member A,0000,0000,0000,,Is she really a beginner?
+Dialogue: 0,0:10:09.06,0:10:11.39,Main,Saito,0000,0000,0000,,Next, let's switch up teams.
+Dialogue: 0,0:10:11.69,0:10:14.09,Main,Saito,0000,0000,0000,,Livia-san, you'll have to deal with me now.
+Dialogue: 0,0:10:14.40,0:10:15.80,Main,Livia,0000,0000,0000,,I am up for the challenge!
+Dialogue: 0,0:10:20.17,0:10:21.13,Main,Livia,0000,0000,0000,,My word!
+Dialogue: 0,0:10:23.18,0:10:24.68,Main,Livia,0000,0000,0000,,You are a worthy opponent.
+Dialogue: 0,0:10:24.68,0:10:27.44,Main,Aoki,0000,0000,0000,,Saito-kun! You're being a bit childish!
+Dialogue: 0,0:10:27.44,0:10:31.02,Main,Saito,0000,0000,0000,,Sorry, I got kind of carried away.
+Dialogue: 0,0:10:31.33,0:10:34.98,Main,Saito,0000,0000,0000,,It's only a game, so let's all have fun.
+Dialogue: 0,0:10:35.22,0:10:38.83,Main,Saito,0000,0000,0000,,Oh, no. You needn't hold back with me.
+Dialogue: 0,0:10:39.27,0:10:42.77,Main,Saito,0000,0000,0000,,Failing all else,\NI will give it my all as well.
+Dialogue: 0,0:10:43.10,0:10:43.75,Main,Saito,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:46.62,0:10:47.28,Main,Saito,0000,0000,0000,,Huh?!
+Dialogue: 0,0:10:47.66,0:10:51.71,Main,Livia,0000,0000,0000,,If I remember correctly, you can take two \Nsteps while holding the ball, correct?
+Dialogue: 0,0:10:57.02,0:10:58.31,Main,Aoki,0000,0000,0000,,Wait, what?!
+Dialogue: 0,0:10:59.14,0:11:00.60,Main,Clan member B,0000,0000,0000,,Seriously...?
+Dialogue: 0,0:11:01.19,0:11:06.06,Main,Livia,0000,0000,0000,,I-Is it perhaps against the rules to put the \Nball into the hoop while holding it?
+Dialogue: 0,0:11:06.64,0:11:09.45,Main,Clan member B,0000,0000,0000,,H-Holy crap! What the heck was that dunk?!
+Dialogue: 0,0:11:09.45,0:11:11.17,Main,Clan member A,0000,0000,0000,,Didn't she just jump crazy far?
+Dialogue: 0,0:11:11.17,0:11:14.95,Main,Clan member C,0000,0000,0000,,She didn't even have a running start!\NNot even a pro could do that!
+Dialogue: 0,0:11:15.51,0:11:21.32,Main,Livia,0000,0000,0000,,E-Er, well, you see, I happen to, uh... \Npractice Chinese martial arts.
+Dialogue: 0,0:11:21.32,0:11:22.51,Main,Member,0000,0000,0000,,Seriously?
+Dialogue: 0,0:11:22.51,0:11:23.58,Main,Saito,0000,0000,0000,,Livia-san!
+Dialogue: 0,0:11:24.07,0:11:28.05,Main,Saito,0000,0000,0000,,I'm sorry for faking you out so many\Ntimes when you're just a beginner.
+Dialogue: 0,0:11:28.05,0:11:31.54,Main,Saito,0000,0000,0000,,And to think I wanted to go pro.\NIt's laughable, honestly.
+Dialogue: 0,0:11:31.90,0:11:34.75,Main,Livia,0000,0000,0000,,Why is there any need for modesty?
+Dialogue: 0,0:11:34.75,0:11:37.51,Main,Livia,0000,0000,0000,,I'm quite impressed with your \Nfighting spirit, Saito-dono.
+Dialogue: 0,0:11:37.51,0:11:41.32,Main,Saito,0000,0000,0000,,Fighting spirit? This all just \Nmeans I still have a ways to go.
+Dialogue: 0,0:11:41.32,0:11:44.83,Main,Saito,0000,0000,0000,,Oh, that's right! The master \Nis giving a lecture tonight.
+Dialogue: 0,0:11:45.12,0:11:47.67,Main,Saito,0000,0000,0000,,You should join us, Livia-san.
+Dialogue: 0,0:11:47.67,0:11:49.05,Main,Livia,0000,0000,0000,,The master?
+Dialogue: 0,0:11:49.35,0:11:53.25,Main,Saito,0000,0000,0000,,The head of our clan, Noa Minakami-sama!
+Dialogue: 0,0:11:53.25,0:11:57.70,Main,Saito,0000,0000,0000,,I'm sure that if you hear Noa-sama speak, \Nyou'll find your purpose in life!
+Dialogue: 0,0:11:57.70,0:12:00.22,Main,Livia,0000,0000,0000,,Is this person that magnificent?
+Dialogue: 0,0:12:00.22,0:12:01.45,Main,Saito,0000,0000,0000,,But of course!
+Dialogue: 0,0:12:02.16,0:12:07.75,Main,Saito,0000,0000,0000,,Noa-sama was born and raised deep within \NTibet and gained divine powers!
+Dialogue: 0,0:12:07.75,0:12:09.42,Main,Livia,0000,0000,0000,,Divine powers?
+Dialogue: 0,0:12:09.74,0:12:13.30,Main,Aoki,0000,0000,0000,,She can heal wounds and illnesses,
+Dialogue: 0,0:12:13.30,0:12:15.87,Main,Aoki,0000,0000,0000,,drive away disasters, and bring happiness!
+Dialogue: 0,0:12:15.87,0:12:18.71,Main,Livia,0000,0000,0000,,My word! You mean magic actually \Nexists in this world?
+Dialogue: 0,0:12:18.71,0:12:19.59,Main,Aoki and Saito,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:19.59,0:12:20.66,Main,Livia,0000,0000,0000,,Oh, er, nothing.
+Dialogue: 0,0:12:20.91,0:12:23.16,Main,Livia,0000,0000,0000,,Please, allow me to join you!
+Dialogue: 0,0:12:26.77,0:12:30.94,Main - Italics,Kenji,0000,0000,0000,,My name is Kenji. I'm a totally \Nnormal college student.
+Dialogue: 0,0:12:41.32,0:12:43.80,Main - Italics,Kenji,0000,0000,0000,,Hey, we work at the same place.
+Dialogue: 0,0:12:43.80,0:12:44.78,Main - Italics,Saki,0000,0000,0000,,My name is Saki.
+Dialogue: 0,0:12:45.10,0:12:48.25,Main - Italics,Kenji,0000,0000,0000,,Saki-chan! Please go out with me!
+Dialogue: 0,0:12:48.25,0:12:49.95,Main - Italics,Saki,0000,0000,0000,,I'll totes go out with you!
+Dialogue: 0,0:12:50.52,0:12:51.82,Main - Italics,Kenji,0000,0000,0000,,Saki-chan!
+Dialogue: 0,0:12:52.14,0:12:55.36,Main - Italics,Livia,0000,0000,0000,,What a shocking turn of events!
+Dialogue: 0,0:12:55.36,0:12:58.76,Main - Italics,Livia,0000,0000,0000,,What's going to happen \Nto Kenji and Saki now?
+Dialogue: 0,0:12:59.10,0:13:04.28,Main - Italics,Doctor,0000,0000,0000,,Unfortunately, the chances of her regaining \Nconsciousness are extremely low.
+Dialogue: 0,0:13:05.78,0:13:07.11,Main - Italics,Kenji,0000,0000,0000,,Saki-chan...
+Dialogue: 0,0:13:07.89,0:13:09.41,Main - Italics,Livia,0000,0000,0000,,I have to wonder, though...
+Dialogue: 0,0:13:09.41,0:13:13.52,Main - Italics,Livia,0000,0000,0000,,Why do this mysterious woman and \Nthese words appear every so often?
+Dialogue: 0,0:13:16.36,0:13:21.82,Main - Italics,Livia,0000,0000,0000,,Hrm, it's a bit of an annoyance,\N but I suppose I'll ignore it.
+Dialogue: 0,0:13:23.27,0:13:27.28,Main - Italics,Kenji,0000,0000,0000,,There's no meaning to my \Nlife without Saki-chan...
+Dialogue: 0,0:13:27.96,0:13:31.87,Main - Italics,Akira,0000,0000,0000,,Hey, Kenji! You should do \Nsome volunteer work with me!
+Dialogue: 0,0:13:31.87,0:13:34.43,Main - Italics,Kenji,0000,0000,0000,,You're Akira, my friend from college!
+Dialogue: 0,0:13:34.43,0:13:37.12,Main - Italics,Kenji,0000,0000,0000,,You do volunteer work?
+Dialogue: 0,0:13:37.12,0:13:38.18,Main - Italics,Akira,0000,0000,0000,,Yup!
+Dialogue: 0,0:13:38.18,0:13:42.80,Main - Italics,Akira,0000,0000,0000,,Along with my friends and family\Nat the World's Branch Hill Clan!
+Dialogue: 0,0:13:43.56,0:13:48.11,Main - Italics,Noa,0000,0000,0000,,Kenji-san, I am the master \Nof our clan, Noa Minakami.
+Dialogue: 0,0:13:48.11,0:13:52.36,Main - Italics,Noa,0000,0000,0000,,I need your strength in \Norder to save this world!
+Dialogue: 0,0:14:01.97,0:14:04.24,Main - Italics,Kenji,0000,0000,0000,,Wh-What is this?!
+Dialogue: 0,0:14:04.94,0:14:09.15,Main - Italics,Noa,0000,0000,0000,,Our world is being devoured \Nby an evil force.
+Dialogue: 0,0:14:09.62,0:14:11.00,Main - Italics,Kenji,0000,0000,0000,,I had no idea!
+Dialogue: 0,0:14:11.00,0:14:13.80,Main - Italics,Livia,0000,0000,0000,,Another surprising development!
+Dialogue: 0,0:14:13.80,0:14:17.34,Main - Italics,Livia,0000,0000,0000,,But that voice really is obnoxious...
+Dialogue: 0,0:14:14.91,0:14:18.83,Main - Top + Italics,Noa,0000,0000,0000,,Everything will be okay if \Nyou believe in the clan.
+Dialogue: 0,0:14:18.83,0:14:23.32,Main - Top + Italics,Noa,0000,0000,0000,,Give your money to the clan.
+Dialogue: 0,0:14:24.04,0:14:27.79,Main - Top + Italics,Monster,0000,0000,0000,,You will stand in the way of evil no longer!
+Dialogue: 0,0:14:26.73,0:14:29.16,Main - Italics,Kenji,0000,0000,0000,,Everyone! We need to work together!
+Dialogue: 0,0:14:29.16,0:14:30.01,Main - Italics,All,0000,0000,0000,,Yeah!
+Dialogue: 0,0:14:30.35,0:14:35.52,Main - Italics,Noa,0000,0000,0000,,Believe in God's love. \NThis world is overflowing with hope.
+Dialogue: 0,0:14:45.85,0:14:47.26,Main - Italics,Kenji,0000,0000,0000,,Saki-chan!
+Dialogue: 0,0:14:48.14,0:14:49.32,Main - Italics,Saki,0000,0000,0000,,Kenji-kun!
+Dialogue: 0,0:14:49.59,0:14:52.53,Main - Italics,Noa,0000,0000,0000,,When evil blossoms within people's hearts,
+Dialogue: 0,0:14:52.53,0:14:55.52,Main - Italics,Noa,0000,0000,0000,,darkness will fall upon \Nthis world once again.
+Dialogue: 0,0:14:56.01,0:15:00.17,Main - Italics,Noa,0000,0000,0000,,Our battle has only just begun.
+Dialogue: 0,0:15:00.17,0:15:01.88,Main - Italics,Kenji,0000,0000,0000,,Noa-sama...
+Dialogue: 0,0:15:01.88,0:15:04.53,Main - Italics,Kenji,0000,0000,0000,,As members of the clan,
+Dialogue: 0,0:15:04.53,0:15:08.87,Main - Italics,Kenji,0000,0000,0000,,we offer you our bodies, hearts, money...\N everything to continue fighting!
+Dialogue: 0,0:15:08.87,0:15:12.27,Main - Italics,Noa,0000,0000,0000,,Thank you, my warriors of light.
+Dialogue: 0,0:15:19.15,0:15:22.16,Main,Livia,0000,0000,0000,,That was quite entertaining!
+Dialogue: 0,0:15:22.16,0:15:26.24,Main,Livia,0000,0000,0000,,Especially at the end! It was great\Nto see them defeat the monster.
+Dialogue: 0,0:15:26.24,0:15:31.06,Main,Aoki,0000,0000,0000,,I'm glad to hear it.\NYou have real potential, Livia-san.
+Dialogue: 0,0:15:31.40,0:15:34.67,Main,Livia,0000,0000,0000,,By the way, why were there flashes\Nof a picture of that woman?
+Dialogue: 0,0:15:34.67,0:15:38.18,Main,Livia,0000,0000,0000,,Not to mention the strange voice that \Nkept talking in the latter half...
+Dialogue: 0,0:15:38.87,0:15:40.61,Main,Aoki,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:15:40.99,0:15:44.41,Main,Livia,0000,0000,0000,,Huh? Oh, er, never mind.
+Dialogue: 0,0:15:44.29,0:15:47.09,Main,Sign,0000,0000,0000,,{\fad(120,1)\fnComic Sans MS\fs16\shad0\c&H4E5652&\3c&HEEEEEC&\move(475.429,308.286,258.286,308.286)}Keichan\N2 Hill Bills
+Dialogue: 0,0:15:44.29,0:15:47.09,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs16\shad0\c&H4E5652&\3c&HEEEEEC&\move(741.429,54,527.429,54)}Miso Soup\N1 Hill Bill
+Dialogue: 0,0:15:44.29,0:15:47.09,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs16\shad0\c&H4E5652&\3c&HEEEEEC&\move(752.889,246,544,246)}Gyoza \N2 Hill Bills
+Dialogue: 0,0:15:44.61,0:15:47.09,Main,Sign,0000,0000,0000,,{\fad(120,1)\fnComic Sans MS\fs16\shad0\c&H4E5652&\3c&HEEEEEC&\move(174.286,65.429,-15.714,65.429)}White Rice\N1 Hill Bill
+Dialogue: 1,0:15:45.76,0:15:47.08,Main,Livia,0000,0000,0000,,Let's dig in!
+Dialogue: 0,0:15:48.34,0:15:50.44,Main,Aoki,0000,0000,0000,,Do you like it?
+Dialogue: 0,0:15:50.44,0:15:53.94,Main,Livia,0000,0000,0000,,Yes! Especially this chicken \Ndish. It's delightful!
+Dialogue: 0,0:15:54.30,0:15:58.13,Main - Top,Saito,0000,0000,0000,,That's called keichan.\NIt's a local delicacy in Gifu.
+Dialogue: 0,0:15:55.55,0:16:03.40,Main,Sign,0000,0000,0000,,{\fad(480,1)\fs10\fnArial\b1\shad0\blur2\pos(320.571,299.143)\3c&H343434&}Keichan: Chicken marinated in a miso or soy sauce base and then sauteed with cabbage\N and other ingredients. Seasoning may vary depending on the household or restaurant.
+Dialogue: 0,0:15:58.13,0:16:03.41,Main - Top,Livia,0000,0000,0000,,I see! The miso flavor soaked through \Nthe chicken is positively delicious.
+Dialogue: 0,0:16:03.78,0:16:07.55,Main,Saito,0000,0000,0000,,What kinds of foods do you \Nusually eat, Livia-san?
+Dialogue: 0,0:16:07.55,0:16:11.62,Main,Livia,0000,0000,0000,,Let's see... I'd say my diet \Nprimarily consists of instant noodles.
+Dialogue: 0,0:16:12.01,0:16:15.75,Main,Livia,0000,0000,0000,,Then there's curry, the rice balls the \Nvolunteers make for us, and grasshoppers.
+Dialogue: 0,0:16:15.75,0:16:17.74,Main,Saito,0000,0000,0000,,Ah, yes, grasshoppers.
+Dialogue: 0,0:16:17.74,0:16:18.44,Main,Saito,0000,0000,0000,,Grasshoppers?!
+Dialogue: 0,0:16:18.44,0:16:21.45,Main,Aoki,0000,0000,0000,,Grasshoppers as in the bugs?!
+Dialogue: 0,0:16:21.73,0:16:24.66,Main,Livia,0000,0000,0000,,Yes! They're quite delicious\Nbattered and fried.
+Dialogue: 0,0:16:31.29,0:16:33.50,Main,Livia,0000,0000,0000,,Is she the master you spoke of?
+Dialogue: 0,0:16:33.50,0:16:35.24,Main,Saito,0000,0000,0000,,Yes, that's correct.
+Dialogue: 0,0:16:35.24,0:16:36.22,Main,Livia,0000,0000,0000,,Huh.
+Dialogue: 0,0:16:40.41,0:16:45.69,Main,Noa,0000,0000,0000,,I am truly delighted to see \Nall of you on this lovely night.
+Dialogue: 0,0:16:46.06,0:16:49.75,Main,Noa,0000,0000,0000,,Right now, this world is \Noverflowing with sadness.
+Dialogue: 0,0:16:49.75,0:16:52.40,Main,Noa,0000,0000,0000,,But there is no need to despair!
+Dialogue: 0,0:16:52.96,0:16:57.80,Main - Top,Noa,0000,0000,0000,,If we combine the powers of the members \Nof this clan, no, this family,
+Dialogue: 0,0:16:57.09,0:17:01.33,Main - Italics,Livia,0000,0000,0000,,Will I get to witness \Nthese divine powers soon?
+Dialogue: 0,0:16:57.80,0:17:01.33,Main - Top,Noa,0000,0000,0000,,there is no obstacle we cannot overcome!
+Dialogue: 0,0:17:01.61,0:17:07.24,Main,Noa,0000,0000,0000,,There is a member I'd like\N to reward before all of you tonight.
+Dialogue: 0,0:17:07.66,0:17:09.31,Main,Noa,0000,0000,0000,,Seiji Uchiyama-san.
+Dialogue: 0,0:17:09.31,0:17:10.16,Main,Uchiyama,0000,0000,0000,,Yes.
+Dialogue: 0,0:17:11.46,0:17:13.51,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(480,1)\c&HF9FBF9&\pos(322.325,278.053)}Seiji Uchiyama
+Dialogue: 0,0:17:13.78,0:17:14.74,Main - Italics,Livia,0000,0000,0000,,Oh?
+Dialogue: 0,0:17:14.74,0:17:15.97,Main,Noa,0000,0000,0000,,Please, step right up.
+Dialogue: 0,0:17:16.27,0:17:20.72,Main,Noa,0000,0000,0000,,Uchiyama-san has offered 5,000 \Nhill bills to the clan.
+Dialogue: 0,0:17:21.92,0:17:23.48,Main,Clan member A,0000,0000,0000,,How wonderful!
+Dialogue: 0,0:17:23.48,0:17:25.06,Main,Clan member B,0000,0000,0000,,I need to work even harder!
+Dialogue: 0,0:17:26.02,0:17:31.36,Main,Noa,0000,0000,0000,,To thank him for his dedication, \NI would like to give him a blessing.
+Dialogue: 0,0:17:37.58,0:17:42.39,Main,Noa,0000,0000,0000,,O heaven, protect our brother \Nfrom all calamity!
+Dialogue: 0,0:17:44.49,0:17:47.44,Main - Italics,Livia,0000,0000,0000,,A spell to shield someone from all calamity?
+Dialogue: 0,0:17:47.44,0:17:49.42,Main - Italics,Livia,0000,0000,0000,,Does such a thing actually exist?
+Dialogue: 0,0:17:58.50,0:18:01.71,Main,Uchiyama,0000,0000,0000,,Stay back! Stay back, or I'll kill her!
+Dialogue: 0,0:18:02.05,0:18:05.20,Main,Livia,0000,0000,0000,,Saito-dono, is this also \Npart of the entertainment?
+Dialogue: 0,0:18:05.20,0:18:08.40,Main,Saito,0000,0000,0000,,I-I'm very sorry. \NI don't know what's going on.
+Dialogue: 0,0:18:08.71,0:18:12.35,Main,Noa,0000,0000,0000,,Uchiyama-san, why are you doing this?
+Dialogue: 0,0:18:12.75,0:18:16.58,Main - Italics,Livia,0000,0000,0000,,Hmm, it is quite impressive that \Nshe is able to hide her fear
+Dialogue: 0,0:18:16.58,0:18:18.69,Main - Italics,Livia,0000,0000,0000,,with that knife up against her.
+Dialogue: 0,0:18:18.69,0:18:20.30,Main,Uchiyama,0000,0000,0000,,Everyone, listen to me!
+Dialogue: 0,0:18:20.05,0:18:21.11,Main - Top,Clan members,0000,0000,0000,,How dare you?!
+Dialogue: 0,0:18:20.30,0:18:22.29,Main,Uchiyama,0000,0000,0000,,This woman is nothing but a con artist!
+Dialogue: 0,0:18:21.11,0:18:21.75,Main - Top,Clan members,0000,0000,0000,,You'll pay!
+Dialogue: 0,0:18:21.75,0:18:23.08,Main - Top,Clan members,0000,0000,0000,,Stop this madness!
+Dialogue: 0,0:18:22.29,0:18:24.40,Main,Uchiyama,0000,0000,0000,,You've all just been brainwashed!
+Dialogue: 0,0:18:23.08,0:18:24.42,Main - Top,Clan members,0000,0000,0000,,Let go of Noa-sama!
+Dialogue: 0,0:18:24.42,0:18:27.03,Main,Uchiyama,0000,0000,0000,,M-My older sister was robbed\N for all she was worth
+Dialogue: 0,0:18:27.03,0:18:31.84,Main,Uchiyama,0000,0000,0000,,by the clan three years ago,\Nand then she stole from our family!
+Dialogue: 0,0:18:31.84,0:18:35.38,Main,Uchiyama,0000,0000,0000,,Because of that, \NI had to drop out of high school!
+Dialogue: 0,0:18:35.38,0:18:36.83,Main,Livia,0000,0000,0000,,Is that true?
+Dialogue: 0,0:18:35.38,0:18:39.22,Main - Top,Uchiyama,0000,0000,0000,,An evil cult that exploits its members for \Nmoney with phony spiritual powers...
+Dialogue: 0,0:18:37.54,0:18:40.85,Main,Saito,0000,0000,0000,,N-No! It can't be.
+Dialogue: 0,0:18:39.22,0:18:40.85,Main - Top,Uchiyama,0000,0000,0000,,That's what this clan is!
+Dialogue: 0,0:18:40.85,0:18:44.90,Main,Noa,0000,0000,0000,,Everyone! Please do not blame \NUchiyama-san for his actions.
+Dialogue: 0,0:18:44.90,0:18:47.82,Main,Noa,0000,0000,0000,,We are all family here!
+Dialogue: 0,0:18:49.94,0:18:50.88,Main,Uchiyama,0000,0000,0000,,Damn it!
+Dialogue: 0,0:18:51.28,0:18:55.20,Main,Uchiyama,0000,0000,0000,,Then show us proof that you're \Nnot just some con artist!
+Dialogue: 0,0:18:55.53,0:18:57.44,Main,Noa,0000,0000,0000,,You want proof?
+Dialogue: 0,0:18:57.76,0:19:01.12,Main,Uchiyama,0000,0000,0000,,You just blessed me a \Nsecond ago to protect me
+Dialogue: 0,0:19:01.12,0:19:03.71,Main,Uchiyama,0000,0000,0000,,from any kind of disaster, right?
+Dialogue: 0,0:19:03.71,0:19:07.99,Main,Uchiyama,0000,0000,0000,,So let's put those divine powers\Nof yours to the test!
+Dialogue: 0,0:19:14.65,0:19:17.63,Main - Italics,Livia,0000,0000,0000,,Yeah, he totally just stabbed himself.
+Dialogue: 0,0:19:19.44,0:19:21.28,Main,Uchiyama,0000,0000,0000,,Well, Master?
+Dialogue: 0,0:19:21.28,0:19:25.68,Main,Uchiyama,0000,0000,0000,,I just received your blessing \Na moment ago, didn't I?
+Dialogue: 0,0:19:25.68,0:19:28.06,Main,Uchiyama,0000,0000,0000,,So how do you explain this?
+Dialogue: 0,0:19:28.06,0:19:33.65,Main,Noa,0000,0000,0000,,Th-That blessing was \Nto protect you from evil.
+Dialogue: 0,0:19:34.05,0:19:38.68,Main,Noa,0000,0000,0000,,It cannot stop you from harming yourself.
+Dialogue: 0,0:19:39.25,0:19:41.31,Main,Uchiyama,0000,0000,0000,,Yeah, okay.
+Dialogue: 0,0:19:41.82,0:19:44.36,Main,Uchiyama,0000,0000,0000,,I guess I'll buy that.
+Dialogue: 0,0:19:44.98,0:19:48.83,Main,Uchiyama,0000,0000,0000,,All right, Noa-sama. I was wrong.
+Dialogue: 0,0:19:49.21,0:19:53.74,Main,Uchiyama,0000,0000,0000,,So please save me with \Nyour miraculous powers.
+Dialogue: 0,0:19:54.30,0:19:57.21,Main,Uchiyama,0000,0000,0000,,You can't just sit by...
+Dialogue: 0,0:19:57.21,0:20:00.27,Main,Uchiyama,0000,0000,0000,,while a family member dies \Nin front of you, right?
+Dialogue: 0,0:20:00.63,0:20:02.71,Main,Noa,0000,0000,0000,,I-I...
+Dialogue: 0,0:20:03.06,0:20:06.80,Main - Italics,Livia,0000,0000,0000,,It appears as though she \Ncannot use healing magic.
+Dialogue: 0,0:20:07.21,0:20:08.42,Main,Livia,0000,0000,0000,,Oh, very well.
+Dialogue: 0,0:20:09.83,0:20:10.64,Main,Saito,0000,0000,0000,,Livia-san?
+Dialogue: 0,0:20:13.16,0:20:14.23,Main,Security,0000,0000,0000,,Hey, stay back!
+Dialogue: 0,0:20:14.52,0:20:16.86,Main,Noa,0000,0000,0000,,Wh-Who are you?
+Dialogue: 0,0:20:16.86,0:20:19.07,Main,Livia,0000,0000,0000,,Just some homeless passerby.
+Dialogue: 0,0:20:33.90,0:20:36.43,Main,Uchiyama,0000,0000,0000,,Huh? The pain's gone...?
+Dialogue: 0,0:20:36.43,0:20:38.46,Main,Livia,0000,0000,0000,,Well, that should do it.
+Dialogue: 0,0:20:39.28,0:20:42.42,Main,Livia,0000,0000,0000,,It will leave a scar, \Nbut you can live with that.
+Dialogue: 0,0:20:42.42,0:20:43.69,Main,Uchiyama,0000,0000,0000,,R-Right...
+Dialogue: 0,0:20:43.69,0:20:45.88,Main,Noa,0000,0000,0000,,Our savior...
+Dialogue: 0,0:20:46.28,0:20:46.85,Main,Livia,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:46.85,0:20:49.04,Main,Noa,0000,0000,0000,,There's no doubt about it!
+Dialogue: 0,0:20:49.04,0:20:52.79,Main,Noa,0000,0000,0000,,You must be our savior sent from the heavens!
+Dialogue: 0,0:20:52.79,0:20:53.80,Main,Livia,0000,0000,0000,,I beg your pardon?
+Dialogue: 0,0:20:54.23,0:20:58.03,Main,Noa,0000,0000,0000,,I have been waiting an eternity \Nfor this day to arrive.
+Dialogue: 0,0:20:58.03,0:21:01.77,Main,Noa,0000,0000,0000,,Lady Savior, I offer you \Neverything our clan has.
+Dialogue: 0,0:21:01.77,0:21:04.75,Main,Noa,0000,0000,0000,,So please, show us the way to salvation!
+Dialogue: 0,0:21:04.75,0:21:05.70,Main,Livia,0000,0000,0000,,Huh?!
+Dialogue: 0,0:21:05.70,0:21:08.15,Main,Livia,0000,0000,0000,,Er, I really can't help you...
+Dialogue: 0,0:21:12.19,0:21:16.46,Main,Aoki,0000,0000,0000,,Lady Savior! Please show us the way!
+Dialogue: 0,0:21:16.46,0:21:19.10,Main,Noa,0000,0000,0000,,I beg of you, Lady Savior!
+Dialogue: 0,0:21:21.00,0:21:24.22,Main,Livia,0000,0000,0000,,I'm terribly sorry, but I must decline.
+Dialogue: 0,0:21:24.62,0:21:27.25,Main,Livia,0000,0000,0000,,After all, there's someone waiting for me.
+Dialogue: 0,0:21:28.27,0:21:29.39,Main,Livia,0000,0000,0000,,I bid you farewell!
+Dialogue: 0,0:21:29.65,0:21:31.76,Main,Noa,0000,0000,0000,,Please wait, Lady Savior!
+Dialogue: 0,0:21:32.12,0:21:34.97,Main,Noa,0000,0000,0000,,Everyone! Please stop her!
+Dialogue: 0,0:21:36.44,0:21:40.52,Main,Saito,0000,0000,0000,,Please don't go, Livia-san! No, Lady Savior!
+Dialogue: 0,0:21:40.52,0:21:44.42,Main,Livia,0000,0000,0000,,Saito-dono, I am no savior.
+Dialogue: 0,0:21:49.09,0:21:51.42,Main,Livia,0000,0000,0000,,I had a lot of fun playing \Nbasketball with you.
+Dialogue: 0,0:21:58.32,0:22:02.95,Main - Italics,Livia,0000,0000,0000,,It's been quite some time since I last \Ngot to frolic and dine with people my age.
+Dialogue: 0,0:22:06.07,0:22:08.78,Main - Italics,Livia,0000,0000,0000,,It was rather fun, but...
+Dialogue: 0,0:23:37.43,0:23:41.98,Main,Sign,0000,0000,0000,,{\pos(318.154,105.077)\fnArial\fs12\shad0\c&H102A37&\3c&H4FD5EA&\b1}I will come for you, Princess, \Nno matter what! -Livia
+Dialogue: 0,0:23:42.47,0:23:46.99,Main,Clan Exec,0000,0000,0000,,Unfortunately, it appears \Nwe've lost sight of our lady savior.
+Dialogue: 0,0:23:47.27,0:23:48.86,Main,Noa,0000,0000,0000,,I see.
+Dialogue: 0,0:23:49.79,0:23:53.63,Main - Top,Noa,0000,0000,0000,,Livia-sama, I hope to see you again soon.
+Dialogue: 0,0:23:50.65,0:23:54.95,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(480,1)\c&HDA6D8D&\pos(368.671,275.819)}Noa Minakami
+Dialogue: 0,0:23:50.65,0:23:54.95,Main,Sign,0000,0000,0000,,{\fnCourier New\an8\fs20\b1\shad0\bord0\fad(480,1)\c&HDA6D8D&\pos(88.056,260.434)}Religious\NLeader
+Dialogue: 0,0:23:54.95,0:24:09.96,Main,Sign,0000,0000,0000,,{\bord3\fnCourier New\b1\shad0\fs16\pos(538.91,290.364)}#Next Time
+Dialogue: 0,0:23:55.36,0:23:58.62,Main - Top,Sara,0000,0000,0000,,I would like to go to school.
+Dialogue: 0,0:23:58.62,0:24:01.49,Main - Top,Sosuke,0000,0000,0000,,You didn't have school in your last world?
+Dialogue: 0,0:24:01.49,0:24:06.24,Main - Top,Sara,0000,0000,0000,,It was the norm for the imperial \Nfamily and nobles to hire tutors.
+Dialogue: 0,0:24:06.24,0:24:09.64,Main - Top,Sosuke,0000,0000,0000,,School, huh? I guess I can try something.
+
+ 
